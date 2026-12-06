@@ -16,3 +16,13 @@
 - *İndirme tarihi:* 06.12.2026
 - *Dosya adı ve boyutu:* İndirilen .gtf.gz dosyasının tam adı ve boyutu eklenecek (25 MB üzerindeyse yerel diskte tutulup burada belgelenecek; altındaysa data/raw/ içine yüklenecek).
 - *Not:* İntron türetme analizi için kullanılacaktır.
+### Drosophila melanogaster (BDGP6) — Nazlı Aydemir
+- *Kaynak / Sürüm:* Ensembl (BDGP6)
+- *İndirme tarihi:* 06.12.2026
+- *Dosya adı ve boyutu:* İndirilen .gtf.gz dosyasının tam adı ve boyutu eklenecek (25 MB altındaysa data/raw/ içine yüklenecek; üzerindeyse yerel diskte tutulup burada belgelenecek)
+- *Not:* Ortak ayrıştırma (parsing) fonksiyonu ve Drosophila genom mimarisi analizi için kullanılacaktır.
+- ### Escherichia coli K-12 MG1655 (NC_000913.3) — Kadir Köse
+- *Kaynak / Sürüm:* NCBI (NC_000913.3, GFF3)
+- *İndirme tarihi:* 06.12.2026
+- *Dosya adı ve boyutu:* sequence.gff3 ve ncbi_dataset.zip (data/raw/ klasöründe yer alıyor; dosya boyutları MB cinsinden eklenecek)
+- *Not:* Birleştirme ve özet/karşılaştırma tabloları için kullanılacaktır.
