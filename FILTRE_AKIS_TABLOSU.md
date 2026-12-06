@@ -1,11 +1,11 @@
 # Filtre Akış Tablosu — MBG403 Grup 6
 
-Ortak şema hedefleri: organizma, gen_id, biyotip, gen_uzunlugu, ekzon_sayisi, transkript_sayisi.
+Bu tablo, beş organizmanın ham anotasyon dosyalarından (GTF / GFF3) ortak analiz şemasına (organizma, gen_id, biyotip, gen_uzunlugu, ekzon_sayisi, transkript_sayisi) geçişte uygulanacak filtre adımlarını ve mevcut durumu göstermektedir.
 
-| Adım | Filtre / İşlem Adımı | Açıklama (Basit Özet) | Drosophila melanogaster (BDGP6) | Homo sapiens (GRCh38) | Arabidopsis thaliana (TAIR10) | Saccharomyces cerevisiae (R64) | Escherichia coli K-12 (NC_000913.3) |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| *1* | Ham dosya / kayıt durumu | Kaynak dosyadan okunan ham satır sayısı veya dosya durumu | Beklemede | 145 MB (Genes-including_alt.gtf.gz, yerel) | Beklemede | 4.3 MB (Genes-including_alt.gtf.gz) | sequence.gff3 / ncbi_dataset.zip |
-| *2* | Yorum / üstbilgi satırlarının çıkarılması | # ile başlayan açıklama/başlık satırları atlanır | Beklemede | Çalıştırılacak | Beklemede | Çalıştırılacak | Çalıştırılacak |
-| *3* | Gen kayıtlarının seçilmesi | gene özellik satırları (veya ilgili gen kayıtları) ayrılır | Beklemede | Çalıştırılacak | Beklemede | Çalıştırılacak | Çalıştırılacak |
-| *4* | Eksik / geçersiz alan temizliği | Boş gen_id, geçersiz koordinat/uzunluk (<= 0) veya eksik biyotip satırları elenir | Beklemede | Çalıştırılacak | Beklemede | Çalıştırılacak | Çalıştırılacak |
-| *5* | Ortak şemaya dönüştürme | organizma, gen_id, biyotip, gen_uzunlugu, ekzon_sayisi, transkript_sayisi tablosuna çevrilir | Beklemede | Çalıştırılacak | Beklemede | Çalıştırılacak | Çalıştırılacak |
+| Adım | Filtre / İşlem Adımı | Yapılan İşlem (Kısa Açıklama) | Drosophila melanogaster (BDGP6) | Homo sapiens (GRCh38) | Arabidopsis thaliana (TAIR10) | Saccharomyces cerevisiae (R64) | Escherichia coli K-12 (NC_000913.3) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| *1* | Ham veri temini ve envanter | Kaynak veritabanından (Ensembl / NCBI) anotasyon dosyalarının alınması ve boyut/konum kaydı | Dosya kontrolü / indirme aşamasında | 145 MB (Genes-including_alt.gtf.gz, yerel kayıt) | Dosya kontrolü / indirme aşamasında | 4.3 MB (Genes-including_alt.gtf.gz, repoda) | sequence.gff3 / ncbi_dataset.zip (repoda) |
+| *2* | Yorum ve başlık satırlarının temizlenmesi | Dosya başındaki # ile başlayan açıklama/üstbilgi satırlarının atlanması | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak |
+| *3* | Gen kayıtlarının seçilmesi | gene (veya ilgili gen düzeyindeki) kayıtların diğer özellik satırlarından (exon, CDS, transcript vb.) ayrılması | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak |
+| *4* | Eksik veya hatalı kayıtların elenmesi | Boş gen_id, eksik biyotip veya geçersiz koordinat/uzunluk (<= 0) içeren kayıtların çıkarılması | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak | Ayrıştırma adımında uygulanacak |
+| *5* | Ortak şemaya dönüştürme ve birleştirme | Kayıtların organizma, gen_id, biyotip, gen_uzunlugu, ekzon_sayisi, transkript_sayisi sütunlarına çevrilmesi | Ortak şemaya aktarılacak | Ortak şemaya aktarılacak | Ortak şemaya aktarılacak | Ortak şemaya aktarılacak | Ortak şemaya aktarılacak |
